@@ -19,7 +19,8 @@ This project classifies the 60,000 color images (32×32 pixels, 10 classes) in C
 
 ## Repository contents
 
-- `cifar10_classification.py`: the full pipeline (data checks, split, CNN, MLP, Random Forest, SVM with PCA, and the final comparison).
+- `CIFAR10_Classification.ipynb`: the full notebook with all experiments, plots, and confusion matrices (run it in Google Colab with a GPU).
+- `cifar10_classification.py`: a condensed script that runs only the final models and the comparison.
 - `CIFAR10_Project_Report.pdf`: the full course report with methodology, all experiments, and results.
 - `README.md`: this file.
 
@@ -33,6 +34,8 @@ pip install tensorflow scikit-learn numpy pandas
 ```
 
 ## Run
+
+Open `CIFAR10_Classification.ipynb` in Google Colab and run all cells (Runtime > Change runtime type > T4 GPU). To run the condensed script instead:
 
 ```bash
 python cifar10_classification.py
