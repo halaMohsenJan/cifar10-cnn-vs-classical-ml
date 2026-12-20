@@ -20,6 +20,7 @@ This project classifies the 60,000 color images (32×32 pixels, 10 classes) in C
 ## Repository contents
 
 - `cifar10_classification.py`: the full pipeline (data checks, split, CNN, MLP, Random Forest, SVM with PCA, and the final comparison).
+- `CIFAR10_Project_Report.pdf`: the full course report with methodology, all experiments, and results.
 - `README.md`: this file.
 
 ## Requirements
